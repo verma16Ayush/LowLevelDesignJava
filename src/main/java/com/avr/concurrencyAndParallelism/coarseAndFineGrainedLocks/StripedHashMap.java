@@ -29,7 +29,7 @@ public class StripedHashMap {
         return stripe;
     }
 
-    public int get(Integer key) {
+    public Integer get(Integer key) {
         int stripe = stripeForKey(key);
         Map<Integer, Integer> bucket = buckets.get(stripe);
         Lock lock = locks[stripe];
